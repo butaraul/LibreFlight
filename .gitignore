@@ -1,0 +1,12 @@
+# Big or generated files. The game files (assets/) come from LibreFlight-mac.zip on the Releases page.
+/assets/
+/LibreFlight.app/
+/build/
+/dist/
+/backup/
+/blender/
+/web/
+/data/raw/
+/data/*.log
+__pycache__/
+.DS_Store

@@ -1,0 +1,46 @@
+LibreFlight: sources and licences
+
+CODE
+The program (src, tools) is under the GNU GPL, version 3. See LICENSE.
+F-16 aerodynamic tables: AeroBenchVVPython by Stanley Bak and others (GPL v3), based on published NASA wind-tunnel data (Stevens & Lewis). https://github.com/stanleybak/AeroBenchVVPython
+
+AIRCRAFT
+Converted and changed for this game in Blender: geometry, materials, cockpits and some sounds. Full licence texts are in LICENSES. tools/fetch_planes.sh gets the originals.
+  F-16: NikolaiVChr and the FlightGear F-16 contributors (GPL v2). https://github.com/NikolaiVChr/f16  Also the source of most sounds.
+  F-14: Richard Harrison (Zaretto), Alexis Bory, Enrique Laso, Anders Gidenstam (GPL v2). https://github.com/Zaretto/f-14b
+  F-15: Richard Harrison (Zaretto), Alexis Bory, Anders Gidenstam (GPL v2 or later). https://github.com/Megaf/F-15
+  A-10: the FlightGear A-10 contributors (GPL v2). https://github.com/l0k1/A-10
+  MiG-29: Sergey "Mercenary_Mercury" Salov, Enrique Laso Leon (GPL v3; the AChS-1 clock is GPL v2). https://github.com/Mercenary-Mercury/MiG-29_9-12
+  Boeing 737-800: the FlightGear 737-800 contributors (GPL v2). https://github.com/soitanen/737-800
+  Boeing 747-400: Gijs de Rooy, Josh Davidson, Jonathan Redpath and others (GPL v2). https://github.com/Gijsrooy/747-400
+  Airbus A380: N. Muraleedharan, Ampere K., I. Cunningham, F. Dalvi, S. Hamilton, Toryx, Tapaninen and others (GPL v2). https://github.com/LincolnWorks-FlightGear/A380-omega
+
+PHOTOS
+Switzerland and nearby: SWISSIMAGE, (c) swisstopo.
+Everywhere else: EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2017), Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/  Colours were adjusted to match the Swiss photos.
+
+TERRAIN HEIGHTS
+Mapterhorn (https://mapterhorn.com/attribution), resampled for this game. Its sources in and around this area:
+  swissALTI3D: Federal Office of Topography swisstopo (Open Government Data)
+  DTM Kanton Zürich: Kanton Zürich, Amt für Raumentwicklung, Abteilung Geoinformation (CC0)
+  MNT LiDAR HD: Institut national de l'information géographique et forestière IGN (Licence Ouverte / Open Licence version 2.0)
+  RGE ALTI® 1m Metropolitan France: Institut national de l'information géographique et forestière IGN (Licence Ouverte / Open Licence version 2.0)
+  TINITALY, a digital elevation model of Italy with a 10 meters cell size (Version 1.1): Istituto Nazionale di Geofisica e Vulcanologia (INGV) (Creative Commons Namensnennung 4.0 International (CC BY 4.0))
+  Modello Digitale del Terreno (DTM): Dati estratti dal Modello Digitale del Terreno (DTM) della Regione Autonoma Valle d'Aosta (CC BY 4.0)
+  RIPRESA AEREA ICE 2009-2011 - DTM 5: Regione Piemonte - A1613B - Sistema informativo territoriale e ambientale (CC BY 4.0)
+  DTM 5X5 - Modello digitale del terreno (ed. 2015): Regione Lombardia (CC BY 4.0)
+  DGM 1 Baden-Württemberg: LGL, www.lgl-bw.de, dl-de/by-2-0 (Datenlizenz Deutschland - Namensnennung - Version 2.0)
+  Digitales Geländemodell 1m (DGM1): Bayerische Vermessungsverwaltung (CC BY 4.0)
+  Digitales Geländemodell Gitterweite 1 m: ©GeoBasis-DE / LVermGeoRP 2025 (DL-DE->BY-2.0)
+  DGM 1 Saarland: GeoBasis DE/LVGL-SL 2025 (Datenlizenz Deutschland – Namensnennung – Version 2.0)
+  Digitales Geländehöhenmodell (ALS-DGM) - Höhenraster: BEV - Bundesamt für Eich- und Vermessungswesen (CC-BY-4.0)
+  Digital Elevation Modell (DEM) Austria: geoland.at, Land Kärnten. (CC-BY-4.0: Land Kärnten - data.gv.at)
+  COPERNICUS GLO-30: DLR e.V. 2010-2014, Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA. All rights reserved. Accessed via OpenTopography and AWS Open Data. (COPERNICUS full, free and open license)
+
+MAP DATA
+Buildings and airport layout: (c) OpenStreetMap contributors, Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright  assets/buildings.bin is made from this data and is under the same licence.
+
+TEXTURES
+Ground textures: Poly Haven, CC0.
+
+Trees, airport models, menus and everything else were made for this game.
